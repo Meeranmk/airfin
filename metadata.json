@@ -1,0 +1,8 @@
+{
+  "name": "Air-Fin Technical Services",
+  "description": "Professional web application for Air-Fin Technical Services Pvt Ltd, specializing in ACHE (Air-Fin Cooler) spares and services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
